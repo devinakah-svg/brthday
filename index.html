@@ -1,0 +1,80 @@
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <style>
+        /* CSS untuk mempercantik tampilan */
+        body {
+            background-color: #4c4e5e;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            margin: 0;
+            padding-top: 55px;
+            overflow-y: auto;
+        }
+        .container {
+            text-align: center;
+            background: white;
+            padding: 25px 30px 30px 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 100%;
+            z-index: 1;
+        }
+        h1 { color: #82afce; }
+        .gift-img { font-size: 80px; cursor: pointer; transition: transform 0.3s; }
+        .gift-img:hover { transform: scale(1.1); }
+        #pesan { display: none; margin-top: 20px; font-weight: bold; color: #555; line-height: 1.6; }
+        .confetti { position: absolute; width: 10px; height: 10px; background: #ff0; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="wrapper">
+            <h1>Mpruyyy ada sesuatu dari arek</h1>
+            <div class="gift-img" onclick="bukaKado()">🎁</div>
+            <p>coba Klik kado itu dong!</p>
+        </div>
+        
+        <div id="pesan">
+            <img src="foto dedee.jpeg" alt="Foto Ulang Tahun" 
+         style="width: 100%; max-width: 300px;height: auto; object-fit: cover; border-radius: 15px; margin-top: 10px; margin-bottom: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+
+            <h2>Happy Birthdayy dedee! 🎂</h2>
+            <p>Semoga panjang umur, sehat selalu dan semua keinginanmu terkabul satu persatu ya!</p>
+            <p>gua mau alay dlu. </p>
+            <p>birthday kali ini merasa gimana dee? semoga lebih seru dari tahun lalu yaa.. </p>
+                <p>jangan merasa sendiri ya, ada kita disini. lu mau cerita panjang x lebar x tinggi kita bakal dengerin kok,
+                 ada titik dimana kita bisa merasa down, cape, lelah. jangan jadi yang selalu kuat ya.. klo lu gamau cerita ke yg lain, lu bisa cerita ke gua.
+                 gua disini selalu ada buat lu, kapanpun lu butuh. lu boleh ajak gua kluarr (asal ga malem aja si hehe).
+                 klo lu ada apa2 call me too.. </p>
+
+                <p>makasii yaaa udah hadir di gua dan kita juga. semoga kita bisa terus bareng sampe lulus yaa!!</p>
+
+                <p>jangan lupa makasih ke diri sendiri, udah bertahan selama ini, udah kuat, udah berjuang semampu lo, 
+                 dan udah jadi diri sendiri, bahagia selaluu! i am pround of youu!
+            </p>
+
+            <p><i>"Teruslah jadi versi terbaik dari dirimu sendiri."</i></p>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript untuk efek interaksi
+        function bukaKado() {
+            document.getElementById('wrapper').style.display = 'none';
+            document.getElementById('pesan').style.display = 'block';
+            document.body.style.backgroundColor = '#4c4e5e';
+            
+            // Sederhana: Efek alert tambahan
+            console.log("Kado dibuka!");
+        }
+    </script>
+</body>
+</html>
